@@ -1081,6 +1081,7 @@ public class PDEUIMessages extends NLS {
 	public static String BasicLauncherTab_javaExec;
 
 	public static String BasicLauncherTab_unbound;
+	public static String PluginModelsWait_waiting;
 	public static String ProgramBlock_runProduct;
 
 	public static String BasicLauncherTab_ee;
